@@ -166,7 +166,7 @@ GitHub Actions workflows support automated testing, test report generation, and 
 
 | Name | Role |
 | :--- | :--- |
-| Leen Abdullah Alotaibi | Team Leader |
+| Leen Abdullah Alotaibi | Team Leader , Developer |
 | Luluwa Suliman Alhudaithi | Developer |
 | Ghada Alomar | Developer |
 | Layan Abdullah Alotaibi | Developer |
